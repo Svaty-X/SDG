@@ -14,31 +14,34 @@ Clone the repository or copy the project locally.
 
 
 ## Project Structure
-public/ # Contains index.php, example.php, and images
+```
+public/ # Webroot, contains PHP files and images
 ├─ img/
 │ └─ logo.png
 ├─ index.php
 └─ sample.php
+
 src/ # Source code
 ├─ Application/
 │ └─ PdfGenerator.php
 ├─ Domain/
-│ ├─ Customer/Customer.php
-│ └─ Supplier/Supplier.php
+│ ├─ Customer/
+│ │ └─ Customer.php
+│ └─ Supplier/
+│ └─ Supplier.php
 ├─ Module/
 │ ├─ Delivery/...
 │ ├─ Document/...
 │ └─ Invoice/...
 ├─ Shared/
-│ ├─ Helpers/Translate.php #Contains translations
+│ ├─ Helpers/
+│ │ └─ Translate.php # Contains translations
 │ └─ Pdf/
-│ ├─ fpdf/ # manually included FPDF library
+│ ├─ fpdf/ # Manually included FPDF library
 │ ├─ BasePdf.php
 │ ├─ Config.php
 │ └─ IPdfDocument.php
-autoload.php # custom autoload
-README.md # this file
-
+```
 
 ## Examples
 - Public/index.php
