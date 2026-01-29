@@ -14,7 +14,7 @@ Clone the repository or copy the project locally.
 
 
 ## Project Structure
-public/ # Webroot, contains index.php, example.php, and images
+public/ # Contains index.php, example.php, and images
 ├─ img/
 │ └─ logo.png
 ├─ index.php

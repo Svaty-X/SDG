@@ -146,7 +146,7 @@ $delivery->addItem(new DeliveryItem(2005, "Myš Logitech MX Master", "KS", 3, 95
 
 
 
-switch ($_GET['f']) {
+switch ($_GET['f']) { 
     case "invoice":
         $pdf = new InvoicePdf($_GET['lang'], $customer, $supplier, $invoice);
         $generator = new PdfGenerator();
